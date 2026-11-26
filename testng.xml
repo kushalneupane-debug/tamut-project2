@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="TAMUT Project 2 Suite" verbose="1">
+  <test name="Test Case 1 - Visit Us from About menu">
+    <classes>
+      <class name="edu.tamut.project2.tests.TestVisitUs"/>
+    </classes>
+  </test>
+  <test name="Test Case 2 - Computer Science from search">
+    <classes>
+      <class name="edu.tamut.project2.tests.TestSearchComputerScience"/>
+    </classes>
+  </test>
+  <test name="Test Case 3 - Computer Science from Academics">
+    <classes>
+      <class name="edu.tamut.project2.tests.TestAcademicsComputerScience"/>
+    </classes>
+  </test>
+  <test name="Test Case 4 - Women for A&amp;M-Texarkana from search">
+    <classes>
+      <class name="edu.tamut.project2.tests.TestSearchWomen"/>
+    </classes>
+  </test>
+  <test name="Test Case 5 - Women for A&amp;M-Texarkana from Alumni">
+    <classes>
+      <class name="edu.tamut.project2.tests.TestAlumniWomen"/>
+    </classes>
+  </test>
+</suite>
